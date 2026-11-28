@@ -1,7 +1,43 @@
- CINEVERSE — Discover the World of CinemaPremium Movie Streaming & Cinema Discovery PlatformA modern, high-impact, and fully responsive movie-streaming-style website built exclusively with pure HTML5 and CSS3—with zero JavaScript and no external CSS frameworks.🌐 Live Demo: https://2125divya-web.github.io/CINEVERSE-Movie-Website/✨ Key Features100% Pure HTML5 & CSS3: Built without JavaScript, React, Bootstrap, or Tailwind CSS for ultra-fast load times, clean semantics, and zero runtime errors.Dark Cinematic Aesthetic: Crafted with deep obsidian blacks (#0a0a0f), dark slate surfaces (#13131c), crisp white typography, cinema-red highlights (#e50914), and golden IMDb-style rating accents (#f5c518).Pure CSS :target Sign-In Modal: Interactive Sign-In popup dialog powered entirely by CSS :target pseudo-classes—no JavaScript event listeners required.Pure CSS Responsive Mobile Drawer: Uses a hidden HTML <input type="checkbox"> and CSS :checked sibling combinators to toggle an animated mobile navigation menu.Consistent 2:3 Movie Poster Aspect Ratios: Uses CSS aspect-ratio: 2 / 3 and object-fit: cover across all movie cards so every poster aligns cleanly across desktop, tablet, and mobile screens.📑 Website SectionsSticky Navigation Bar: Custom inline SVG film-reel logo (CINEVERSE), smooth anchor links (Home, Movies, Categories, Top Rated, About, Contact), a styled search bar, a Sign In modal trigger, and a CSS-only mobile drawer.Hero Section: Full-bleed dark gradient overlay with a dramatic cinematic backdrop, bold display typography ("DISCOVER THE WORLD OF CINEMA"), and dual CTA buttons (Explore Movies & Watch Trailer).Featured Movie Spotlight: Showcases the premier title (Eclipse of Titan) with a 2:3 poster, release year, genre, runtime, golden IMDb-style rating (9.2/10), synopsis, and action buttons.Popular Movies Grid: 6 curated movie poster cards spanning Sci-Fi, Action, Thriller, Adventure, Comedy, and Romance, complete with hover zoom animations and star ratings.Movie Storyline & Metadata: Detailed narrative overview paired with a structured metadata grid (Release Date, Director, Genre, Duration, Language, IMDb Rating).Cast & Crew Showcase: Dedicated Director spotlight banner alongside 4 cast profile cards featuring actor portraits, real names, and character roles.Ratings & Audience Reviews: Overall 9.2 / 10 score breakdown with pure-CSS animated star distribution bars and 3 verified viewer review cards.Official Trailer Theater: Widescreen 16:9 responsive trailer theater with a cinematic thumbnail, play trigger, and embedded video player.Related Movies ("You May Also Like"): 4 recommended movie cards with hover overlays, genres, release years, and ratings.About, Contact & Footer: Platform mission overview, contact details, social links, HTML5 inquiry form, quick navigation links, movie categories, and copyright footer.🛠️ Technologies UsedTechnologyPurposeHTML5Semantic structure (<header>, <nav>, <main>, <section>, <article>, <footer>), inline SVG logo, <iframe> trailer embed, and native form validationCSS3CSS custom properties (variables), Flexbox, CSS Grid, aspect-ratio, :target modal transitions, hover animations, and responsive media queriesGoogle FontsBebas Neue (bold uppercase cinema headlines) & Plus Jakarta Sans (clean, legible UI copy)GitHub PagesStatic site hosting and deployment📂 Project StructureCINEVERSE-Movie-Website/
-├── index.html      # Complete HTML5 markup & styling
+# 🎬 CINEVERSE — Premium Cinema & Movie Streaming Showcase
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-e50914?style=for-the-badge&logo=github)](https://2125divya-web.github.io/CINEVERSE-Movie-Website/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Zero JavaScript](https://img.shields.io/badge/JavaScript-0%25%20Pure%20CSS-f5c518?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+**CINEVERSE** is a modern, responsive, dark-themed movie streaming and cinema showcase web application built strictly with **HTML5 and CSS3**—with zero JavaScript and no external CSS frameworks.
+
+🔗 **Live Website:** [https://2125divya-web.github.io/CINEVERSE-Movie-Website/](https://2125divya-web.github.io/CINEVERSE-Movie-Website/)
+
+---
+
+## ✨ Key Features
+
+- **100% Pure HTML5 & CSS3:** Zero JavaScript, zero React/Bootstrap/Tailwind—all interactivity is powered by native CSS states (`:target`, `:checked`, `:hover`, `:focus`).
+- **Cinematic Dark Aesthetic:** Obsidian black (`#09090b`) and deep charcoal surfaces (`#141418`) paired with cinema red (`#e50914`) and IMDb-style gold (`#f5c518`) rating badges.
+- **Sticky Navigation & Pure CSS Modals:** Includes a custom SVG film-reel logo, quick section anchor links, search input bar, a `:target`-driven **Sign In** dialog modal, and a CSS-only mobile drawer menu.
+- **Full-Bleed Hero & Featured Premiere:** Atmospheric cinema hero banner with dual CTAs and a spotlight showcase for *Eclipse of Titan* featuring runtime, genre tags, synopsis, and IMDb rating.
+- **Popular Movies Grid (6 Genres):** Consistent `2:3` aspect-ratio movie poster cards across **Action**, **Comedy**, **Romance**, **Thriller**, **Science Fiction**, and **Adventure**.
+- **Movie Storyline & Cast Showcase:** Detailed movie metadata breakdown (Director, Release Date, Duration, Language, Rating) alongside a 4-member cast grid with character roles.
+- **Ratings & Verified Reviews:** Overall audience rating summary with visual CSS distribution bars and three verified viewer reviews.
+- **16:9 Widescreen Trailer Theater:** Responsive embedded YouTube trailer theater with a theater-frame border and caption bar.
+- **Related Movies & Contact Footer:** 4-card related movie recommendations, platform overview, contact details, social links, and structured multi-column footer.
+- **Fully Responsive Layout:** Fluid CSS Grid and Flexbox layouts with custom media queries tailored for mobile, tablet, and desktop screens.
+
+---
+
+## 🛠️ Technologies Used
+
+- **HTML5:** Semantic structure (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`), accessible forms, and SVG iconography.
+- **CSS3:** CSS Custom Properties (`:root` variables), Flexbox, CSS Grid, keyframe/transition animations, `:target` modal dialogs, checkbox drawer toggles, and responsive `@media` queries.
+- **Google Fonts:** `Bebas Neue` (cinematic display headings) and `Plus Jakarta Sans` (clean body typography).
+
+---
+
+## 📂 Project Structure
+
+```text
+CINEVERSE-Movie-Website/
+├── index.html      # Complete semantic HTML5 structure and content
+├── style.css       # Custom CSS3 dark theme, Grid/Flexbox layouts, and responsive rules
 └── README.md       # Project documentation
-(Note: If separating stylesheets locally, ensure <link rel="stylesheet" href="style.css"> is linked inside the <head> of index.html.)🚀 Getting Started (Local Setup)To run this project locally on your machine:Clone the repository:git clone https://github.com/2125divya-web/CINEVERSE-Movie-Website.git
-Navigate into the project directory:cd CINEVERSE-Movie-Website
-Open in your browser:
-Double-click index.html or launch it using the Live Server extension in VS Code.📱 Responsive BreakpointsDesktop (> 1024px): Full multi-column grids (3-column popular movies, 4-column cast & related movies) and horizontal top navigation bar.Tablet (≤ 1024px): 2-column responsive grids and stacked Storyline/Contact layouts.Mobile Navigation (≤ 860px): Collapses top links and search input into a smooth CSS-powered slide-down hamburger menu.Mobile Phones (≤ 640px): Single-column stacked movie cards and touch-friendly full-width buttons.📄 LicenseThis project is open-source and available for educational and portfolio purposes.© 2026 CINEVERSE. All Rights Reserved.
